@@ -1,0 +1,5 @@
+{
+  "name": "Academic Paper Summarizer with Audio",
+  "description": "An application to upload an academic PDF, generate a structured summary using a multi-step AI process, and create an audio version of the summary in multiple languages.",
+  "requestFramePermissions": []
+}
